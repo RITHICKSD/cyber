@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CyberX — Next-Gen Cybersecurity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <script>
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.add('light-theme');
+        }
+    </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 50 50' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2L45 14V36L25 48L5 36V14L25 2Z' stroke='%2300f0ff' stroke-width='2' fill='none' /%3E%3Ccircle cx='25' cy='24' r='4' fill='%2300f0ff' /%3E%3C/svg%3E">
+</head>
+
+<body class="auth-page">
+
+    <!-- MATRIX RAIN BACKGROUND (REUSE MAIN OVERLAY) -->
+    <canvas id="matrixCanvas" style="position: fixed; inset: 0; z-index: 1; opacity: 0.2;"></canvas>
+
+    <div class="auth-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <!-- GLOBAL RTL TOGGLE IN AUTH PAGES -->
+    <button class="auth-dir-toggle theme-toggle" title="Toggle Theme">
+        <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
+    </button>
+    <button class="auth-dir-toggle dir-toggle" title="Toggle LTR/RTL">
+        <i class="fas fa-globe"></i>
+    </button>
+
+    <div class="auth-container">
+        <div class="auth-header">
+            <a href="index.html" class="auth-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#lgL)" stroke-width="2" fill="none" />
+                        <path d="M25 8L39 16V34L25 42L11 34V16L25 8Z" stroke="url(#lgL)" stroke-width="1.5" fill="none" opacity="0.5" />
+                        <circle cx="25" cy="24" r="4" fill="url(#lgL)" />
+                        <defs>
+                            <linearGradient id="lgL" x1="5" y1="2" x2="45" y2="48">
+                                <stop offset="0%" stop-color="#00f0ff" />
+                                <stop offset="100%" stop-color="#7b2ff7" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+            </a>
+            <h2>Welcome back! Please login to your account</h2>
+        </div>
+
+        <form class="auth-form" onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <div class="form-options">
+                <label class="checkbox-group">
+                    <input type="checkbox"> Remember me
+                </label>
+                <a href="#" class="forgot-link">Forgot password??</a>
+            </div>
+
+            <button type="submit" class="auth-btn">
+                <i class="fas fa-sign-in-alt"></i> LOGIN
+            </button>
+
+            <div class="auth-divider">OR</div>
+
+            <div class="social-btns">
+                <button type="button" class="social-btn">
+                    <i class="fab fa-google" style="color: #ea4335;"></i> Continue with Google
+                </button>
+                <button type="button" class="social-btn">
+                    <i class="fab fa-facebook-f" style="color: #1877f2;"></i> Continue with Facebook
+                </button>
+            </div>
+
+            <div class="auth-footer">
+                Don't have an account? <a href="register.html">Register here</a>
+            </div>
+        </form>
+    </div>
+
+    <!-- REUSE MATRIX SCRIPT -->
+    <script>
+        const canvas = document.getElementById('matrixCanvas');
+        const ctx = canvas.getContext('2d');
+        const resize = () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; };
+        resize();
+        window.addEventListener('resize', resize);
+        const chars = 'CYBERX01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン';
+        const fontSize = 14;
+        let columns = Math.floor(canvas.width / fontSize);
+        let drops = Array(columns).fill(1);
+        const draw = () => {
+            const isLight = document.documentElement.classList.contains('light-theme');
+            ctx.fillStyle = isLight ? 'rgba(240, 242, 245, 0.05)' : 'rgba(3, 3, 8, 0.05)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = isLight ? '#7b2ff7' : '#00f0ff';
+            ctx.font = `${fontSize}px monospace`;
+            for (let i = 0; i < drops.length; i++) {
+                const char = chars[Math.floor(Math.random() * chars.length)];
+                ctx.fillText(char, i * fontSize, drops[i] * fontSize);
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
+                drops[i]++;
+            }
+        };
+
+        // Theme Toggle - Auth Pages
+        document.querySelector('.theme-toggle').addEventListener('click', () => {
+            document.documentElement.classList.toggle('light-theme');
+            const theme = document.documentElement.classList.contains('light-theme') ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+        });
+        setInterval(draw, 16); // ⚡ 60 FPS Speed Boost
+
+        // RTL Toggle - Within Form Only
+        document.querySelectorAll('.dir-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const container = document.querySelector('.auth-container');
+                container.classList.add('switching-dir');
+                container.dir = container.dir === 'rtl' ? 'ltr' : 'rtl';
+                document.documentElement.dir = container.dir;
+                void container.offsetHeight;
+                container.classList.remove('switching-dir');
+            });
+        });
+    </script>
+</body>
+
+</html>

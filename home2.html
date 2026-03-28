@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home 2 — CyberX | Next-Gen Cybersecurity</title>
+  <meta name="description"
+    content="CyberX Home 2 — Discover next-generation cybersecurity innovation, labs, community, and advanced defense tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home2.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 50 50' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2L45 14V36L25 48L5 36V14L25 2Z' stroke='%2300f0ff' stroke-width='2' fill='none' /%3E%3Ccircle cx='25' cy='24' r='4' fill='%2300f0ff' /%3E%3C/svg%3E">
+</head>
+
+<body>
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-spinner"></div>
+      <div class="preloader-text">CYBERX</div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#lgH2)" stroke-width="2" fill="none" />
+            <path d="M25 8L39 16V34L25 42L11 34V16L25 8Z" stroke="url(#lgH2)" stroke-width="1.5" fill="none"
+              opacity="0.5" />
+            <circle cx="25" cy="24" r="4" fill="url(#lgH2)" />
+            <defs>
+              <linearGradient id="lgH2" x1="5" y1="2" x2="45" y2="48">
+                <stop offset="0%" stop-color="#00f0ff" />
+                <stop offset="100%" stop-color="#7b2ff7" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+      </a>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Home <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+            <div class="dropdown-menu">
+              <a href="index.html"><i class="fas fa-home"></i> Home 1</a>
+              <a href="home2.html"><i class="fas fa-layer-group"></i> Home 2</a>
+            </div>
+          </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li>
+            <a href="#">Dashboard <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+            <div class="dropdown-menu">
+              <a href="dashboard.html"><i class="fas fa-user-shield"></i> User Dashboard</a>
+              <a href="admin.html"><i class="fas fa-cogs"></i> Admin Dashboard</a>
+            </div>
+          </li>
+          <li class="mobile-only"><a href="login.html" class="nav-login-btn"><i class="fas fa-lock"></i> Login</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <button class="globe-btn dir-toggle" title="Toggle LTR/RTL"><i class="fas fa-globe"></i></button>
+        <a href="login.html" class="login-btn" style="text-decoration:none;"><i class="fas fa-lock"></i> Login</a>
+      </div>
+      <button class="mobile-toggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- =============== HERO SECTION =============== -->
+  <section class="home2-hero">
+    <div class="hero-bg-video"></div>
+    <div class="hero-gradient-overlay"></div>
+    <div class="hero-mesh"></div>
+    <canvas class="hero-particles-canvas" id="heroParticles"></canvas>
+
+    <div class="container hero2-container">
+      <div class="hero2-text">
+        <div class="hero2-badge"><span class="badge-dot"></span> New: Quantum Encryption Live</div>
+        <h1 class="hero2-title">
+          <span class="line"><span>Defend The</span></span>
+          <span class="line"><span class="text-gradient">Digital Frontier</span></span>
+          <span class="line"><span>With CyberX</span></span>
+        </h1>
+        <p class="hero2-desc">A new era of cybersecurity — discover our innovation labs, join a thriving community, and
+          access the most advanced tools and resources in the industry.</p>
+        <div class="hero2-actions">
+          <a href="#labs" class="btn btn-primary btn-glow"><i class="fas fa-flask"></i> Explore Labs</a>
+          <a href="#forum" class="btn btn-secondary"><i class="fas fa-users"></i> Join Forum</a>
+        </div>
+        <div class="hero2-stats">
+          <div class="hero2-stat-item">
+            <div class="hero2-stat-num">15+</div>
+            <div class="hero2-stat-label">Unique Sections</div>
+          </div>
+          <div class="hero2-stat-item">
+            <div class="hero2-stat-num">100K+</div>
+            <div class="hero2-stat-label">Community</div>
+          </div>
+          <div class="hero2-stat-item">
+            <div class="hero2-stat-num">24/7</div>
+            <div class="hero2-stat-label">Support</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="scroll-indicator" style="z-index:10;"><span>SCROLL</span><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- =============== NEWS TICKER =============== -->
+  <section class="h2-news">
+    <div class="container">
+      <div class="news-scroll-wrap">
+        <div class="news-scroll-track">
+          <span><i class="fas fa-bolt"></i> New zero-day in major firewall appliance detected. Patch now!</span>
+          <span><i class="fas fa-bolt"></i> Ransomware attacks up 37% in Q1 2026.</span>
+          <span><i class="fas fa-bolt"></i> CyberX Labs launches quantum-safe VPN.</span>
+          <span><i class="fas fa-bolt"></i> Major supply chain breach impacts 200+ companies.</span>
+          <span><i class="fas fa-bolt"></i> New zero-day in major firewall appliance detected. Patch now!</span>
+          <span><i class="fas fa-bolt"></i> Ransomware attacks up 37% in Q1 2026.</span>
+          <span><i class="fas fa-bolt"></i> CyberX Labs launches quantum-safe VPN.</span>
+          <span><i class="fas fa-bolt"></i> Major supply chain breach impacts 200+ companies.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== LABS =============== -->
+  <section class="h2-section h2-labs" id="labs">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Innovation Hub</p>
+        <h2>CyberX <span class="text-gradient">Labs</span></h2>
+        <p>Explore our R&D labs where next-gen security is born.</p>
+      </div>
+      <div class="labs-flex">
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon"><i class="fas fa-flask"></i></div>
+          <h4>AI Threat Simulation</h4>
+          <p>Simulate and analyze advanced cyberattacks in a safe, virtualized environment.</p>
+        </div>
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon"><i class="fas fa-robot"></i></div>
+          <h4>Autonomous Defense</h4>
+          <p>Developing self-healing networks and automated incident response systems.</p>
+        </div>
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+          <h4>Quantum Security</h4>
+          <p>Researching quantum-resistant encryption and post-quantum cryptography.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== NEW SECTION 1: THREAT INTELLIGENCE MAP =============== -->
+  <section class="h2-section h2-threat-intel" id="threat-intel">
+    <div class="section-bg-glow" style="width:400px;height:400px;background:rgba(0,240,255,0.06);top:10%;right:-100px;">
+    </div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Live Feed</p>
+        <h2>Global Threat <span class="text-gradient">Intelligence</span></h2>
+        <p>Real-time monitoring of cyber threats across the globe with AI-powered analysis.</p>
+      </div>
+      <div class="threat-intel-grid">
+        <div class="threat-map-visual" data-aos="fade-right">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+            alt="Global Threat Map">
+          <div class="threat-map-overlay"></div>
+          <div class="map-pulse p1"></div>
+          <div class="map-pulse p2"></div>
+          <div class="map-pulse p3"></div>
+          <div class="map-pulse p4"></div>
+          <div class="map-pulse p5"></div>
+        </div>
+        <div data-aos="fade-left">
+          <h3 style="margin-bottom:8px;">Live Threat Dashboard</h3>
+          <p style="color:var(--text-muted);margin-bottom:24px;">Our AI monitors 50M+ endpoints across 190 countries in
+            real time.</p>
+          <div class="threat-stats-list">
+            <div class="threat-stat-row">
+              <span class="label"><i class="fas fa-bug"></i> Malware Detected</span>
+              <div class="bar-wrap">
+                <div class="bar-fill" style="width:85%"></div>
+              </div>
+              <span class="value">1.2M</span>
+            </div>
+            <div class="threat-stat-row">
+              <span class="label"><i class="fas fa-fish"></i> Phishing Blocked</span>
+              <div class="bar-wrap">
+                <div class="bar-fill" style="width:72%"></div>
+              </div>
+              <span class="value">890K</span>
+            </div>
+            <div class="threat-stat-row">
+              <span class="label"><i class="fas fa-skull-crossbones"></i> Ransomware Stopped</span>
+              <div class="bar-wrap">
+                <div class="bar-fill" style="width:60%"></div>
+              </div>
+              <span class="value">340K</span>
+            </div>
+            <div class="threat-stat-row">
+              <span class="label"><i class="fas fa-network-wired"></i> DDoS Mitigated</span>
+              <div class="bar-wrap">
+                <div class="bar-fill" style="width:48%"></div>
+              </div>
+              <span class="value">156K</span>
+            </div>
+            <div class="threat-stat-row">
+              <span class="label"><i class="fas fa-user-secret"></i> Intrusions Blocked</span>
+              <div class="bar-wrap">
+                <div class="bar-fill" style="width:92%"></div>
+              </div>
+              <span class="value">2.1M</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== CYBER RANGE =============== -->
+  <section class="h2-section h2-cyber-range">
+    <div class="container">
+      <div class="cyber-range-box" data-aos="zoom-in">
+        <h2 style="margin-bottom:12px;">Test Your Skills in Our <span class="text-gradient">Cyber Range</span></h2>
+        <p style="color:var(--text-muted);margin-bottom:24px;max-width:500px;margin-left:auto;margin-right:auto;">Try
+          our live attack/defense simulation platform. Can you stop the breach?</p>
+        <div class="range-visual">
+          <div class="range-terminal">
+            <div class="term-header">
+              <span class="term-dot" style="background:#ff5f56"></span>
+              <span class="term-dot" style="background:#ffbd2e"></span>
+              <span class="term-dot" style="background:#27c93f"></span>
+            </div>
+            <div class="term-line">$ cyberx scan --target 192.168.1.0/24</div>
+            <div class="term-line" style="color:#00f0ff;">[*] Scanning 254 hosts...</div>
+            <div class="term-line" style="color:#ffbd2e;">[!] 3 vulnerabilities found</div>
+            <div class="term-line" style="color:#ff5f56;">[!] CVE-2026-1337 — Critical</div>
+            <div class="term-line" style="color:#27c93f;">[+] Auto-patching initiated...</div>
+            <div class="term-line" style="color:#27c93f;">[✓] All threats neutralized</div>
+          </div>
+        </div>
+        <a href="#" class="btn btn-primary btn-glow"><i class="fas fa-gamepad"></i> Launch Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== NEW SECTION 2: CLIENT SUCCESS STORIES =============== -->
+  <section class="h2-section h2-success" id="success">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Case Studies</p>
+        <h2>Client <span class="text-gradient">Success Stories</span></h2>
+        <p>See how leading organizations transformed their security posture with CyberX.</p>
+      </div>
+      <div class="success-grid">
+        <div class="success-card" data-aos="fade-up" data-aos-delay="100">
+          <div style="overflow:hidden;"><img
+              src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=600&q=80"
+              alt="Financial Security" class="success-card-img"></div>
+          <div class="success-card-body">
+            <span class="company-tag">Finance</span>
+            <h4>Global Bank Zero-Breach</h4>
+            <p>Deployed AI-powered threat detection across 12 countries, achieving zero breaches for 18 consecutive
+              months.</p>
+            <div class="success-metric"><span class="metric-val">99.99%</span><span class="metric-label">Uptime
+                Achieved</span></div>
+          </div>
+        </div>
+        <div class="success-card" data-aos="fade-up" data-aos-delay="200">
+          <div style="overflow:hidden;"><img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
+              alt="Healthcare Security" class="success-card-img"></div>
+          <div class="success-card-body">
+            <span class="company-tag">Healthcare</span>
+            <h4>Hospital Chain Protection</h4>
+            <p>Secured 50+ hospitals from ransomware, protecting 10M+ patient records with quantum-safe encryption.</p>
+            <div class="success-metric"><span class="metric-val">10M+</span><span class="metric-label">Records
+                Protected</span></div>
+          </div>
+        </div>
+        <div class="success-card" data-aos="fade-up" data-aos-delay="300">
+          <div style="overflow:hidden;"><img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80"
+              alt="Cloud Security" class="success-card-img"></div>
+          <div class="success-card-body">
+            <span class="company-tag">Technology</span>
+            <h4>Cloud-Native Defense</h4>
+            <p>Migrated security infrastructure for a Fortune 100 tech company, reducing incidents by 94%.</p>
+            <div class="success-metric"><span class="metric-val">94%</span><span class="metric-label">Incident
+                Reduction</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== PARTNERS =============== -->
+  <section class="h2-section h2-partners">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Trusted By</p>
+        <h2>Featured <span class="text-gradient">Partners</span></h2>
+      </div>
+      <div class="partners-flex" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft"
+          class="partner-logo" loading="lazy">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"
+          class="partner-logo" loading="lazy">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" class="partner-logo"
+          loading="lazy">
+        <img src="Cisco_logo_blue_2016.svg.png" alt="Cisco" class="partner-logo" loading="lazy">
+        <img src="download.png" alt="Intel" class="partner-logo" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== ACADEMY =============== -->
+  <section class="h2-section h2-academy">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Learn & Grow</p>
+        <h2>CyberX <span class="text-gradient">Academy</span></h2>
+        <p>Advance your skills with expert-led courses and certifications.</p>
+      </div>
+      <div class="academy-flex">
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h4>Certifications</h4>
+          <p>Get certified in the latest cybersecurity domains and technologies.</p>
+        </div>
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon" style="background:linear-gradient(135deg,rgba(123,47,247,0.1),rgba(0,240,255,0.1));"><i
+              class="fas fa-chalkboard-teacher" style="color:var(--secondary);"></i></div>
+          <h4>Expert Instructors</h4>
+          <p>Learn from the best in the industry with hands-on labs and real-world scenarios.</p>
+        </div>
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-icon" style="background:linear-gradient(135deg,rgba(0,255,136,0.1),rgba(0,240,255,0.1));"><i
+              class="fas fa-laptop-code" style="color:var(--accent);"></i></div>
+          <h4>Hands-on Labs</h4>
+          <p>Practice your skills in a safe, interactive environment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== NEW SECTION 3: SKILLS RADAR =============== -->
+  <section class="h2-section h2-skills" id="skills">
+    <div class="section-bg-glow"
+      style="width:350px;height:350px;background:rgba(123,47,247,0.06);bottom:10%;left:-100px;"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Expertise</p>
+        <h2>Our Core <span class="text-gradient">Capabilities</span></h2>
+        <p>Industry-leading expertise across every cybersecurity domain.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-bars" data-aos="fade-right">
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">Threat Intelligence</span><span
+                class="skill-pct">98%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="98%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">Penetration Testing</span><span
+                class="skill-pct">95%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="95%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">Cloud Security</span><span
+                class="skill-pct">92%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="92%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">Incident Response</span><span
+                class="skill-pct">96%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="96%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">AI/ML Security</span><span
+                class="skill-pct">88%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">Quantum Cryptography</span><span
+                class="skill-pct">82%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="82%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-visual" data-aos="fade-left">
+          <div class="skills-hex-grid">
+            <div class="hex-item"><i class="fas fa-shield-halved"></i><span>Defense</span></div>
+            <div class="hex-item"><i class="fas fa-bug"></i><span>Malware</span></div>
+            <div class="hex-item"><i class="fas fa-lock"></i><span>Encrypt</span></div>
+            <div class="hex-item"><i class="fas fa-network-wired"></i><span>Network</span></div>
+            <div class="hex-item"><i class="fas fa-cloud"></i><span>Cloud</span></div>
+            <div class="hex-item"><i class="fas fa-code"></i><span>DevSec</span></div>
+            <div class="hex-item"><i class="fas fa-eye"></i><span>Monitor</span></div>
+            <div class="hex-item"><i class="fas fa-database"></i><span>Data</span></div>
+            <div class="hex-item"><i class="fas fa-user-secret"></i><span>Intel</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== QUIZ =============== -->
+  <section class="h2-section h2-quiz">
+    <div class="container">
+      <div class="cyber-range-box" data-aos="fade-up">
+        <h2 style="margin-bottom:12px;">Are You Cyber <span class="text-gradient">Smart?</span></h2>
+        <p style="color:var(--text-muted);margin-bottom:28px;max-width:500px;margin-left:auto;margin-right:auto;">Take
+          our 5-question quiz and test your security awareness.</p>
+        <a href="#" class="btn btn-secondary btn-glow"><i class="fas fa-question-circle"></i> Start Quiz</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== CAREERS =============== -->
+  <section class="h2-section h2-careers">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Join Us</p>
+        <h2>Careers at <span class="text-gradient">CyberX</span></h2>
+        <p>Build the future of cybersecurity with our world-class team.</p>
+      </div>
+      <div class="careers-flex">
+        <div class="glass-card career-glass" data-aos="fade-up" data-aos-delay="100">
+          <span class="career-tag">Remote</span>
+          <h4>Security Analyst</h4>
+          <p>Monitor, detect, and respond to cyber threats for global clients.</p>
+          <a href="#" class="btn btn-primary btn-glow" style="margin-top:12px;">Apply</a>
+        </div>
+        <div class="glass-card career-glass" data-aos="fade-up" data-aos-delay="200">
+          <span class="career-tag">Hybrid</span>
+          <h4>Threat Researcher</h4>
+          <p>Analyze malware, discover vulnerabilities, and publish threat intel.</p>
+          <a href="#" class="btn btn-primary btn-glow" style="margin-top:12px;">Apply</a>
+        </div>
+        <div class="glass-card career-glass" data-aos="fade-up" data-aos-delay="300">
+          <span class="career-tag">On-Site</span>
+          <h4>Cloud Security Engineer</h4>
+          <p>Design and secure multi-cloud environments for Fortune 500s.</p>
+          <a href="#" class="btn btn-primary btn-glow" style="margin-top:12px;">Apply</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== EVENTS =============== -->
+  <section class="h2-section h2-events">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Upcoming</p>
+        <h2>CyberX <span class="text-gradient">Events</span></h2>
+      </div>
+      <div class="events-flex">
+        <div class="glass-card event-glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> April 18, 2026</div>
+          <h4>Global Cybersecurity Summit</h4>
+          <p>The biggest cybersecurity conference of the year.</p>
+          <div class="event-location"><i class="fas fa-map-marker-alt"></i> San Francisco, CA</div>
+        </div>
+        <div class="glass-card event-glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> May 5, 2026</div>
+          <h4>AI in Security Webinar</h4>
+          <p>Explore how AI is transforming cybersecurity practices.</p>
+          <div class="event-location"><i class="fas fa-globe"></i> Online</div>
+        </div>
+        <div class="glass-card event-glass" data-aos="fade-up" data-aos-delay="300">
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> June 12, 2026</div>
+          <h4>Red Team Live Workshop</h4>
+          <p>Hands-on red team exercises with industry experts.</p>
+          <div class="event-location"><i class="fas fa-map-marker-alt"></i> London, UK</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== GALLERY =============== -->
+  <section class="h2-section h2-gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Visual</p>
+        <h2>CyberX <span class="text-gradient">Gallery</span></h2>
+      </div>
+      <div class="gallery-masonry">
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80"
+            alt="Cybersecurity Lab" loading="lazy">
+          <div class="gallery-overlay"><span>Cybersecurity Lab</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=80"
+            alt="Network Operations" loading="lazy">
+          <div class="gallery-overlay"><span>Network Operations</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80"
+            alt="Code Analysis" loading="lazy">
+          <div class="gallery-overlay"><span>Code Analysis</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== FORUM =============== -->
+  <section class="h2-section h2-forum" id="forum">
+    <div class="container">
+      <div class="forum-cta-box" data-aos="zoom-in">
+        <h2 style="margin-bottom:12px;">Join the CyberX <span class="text-gradient">Community</span></h2>
+        <p style="color:var(--text-muted);margin-bottom:24px;max-width:500px;margin-left:auto;margin-right:auto;">
+          Connect with security experts, share knowledge, and stay ahead of emerging threats.</p>
+        <a href="#" class="btn btn-primary btn-glow"><i class="fas fa-users"></i> Join Forum</a>
+        <div class="forum-stats">
+          <div class="forum-stat">
+            <div class="num">50K+</div>
+            <div class="lbl">Members</div>
+          </div>
+          <div class="forum-stat">
+            <div class="num">12K+</div>
+            <div class="lbl">Threads</div>
+          </div>
+          <div class="forum-stat">
+            <div class="num">200K+</div>
+            <div class="lbl">Replies</div>
+          </div>
+          <div class="forum-stat">
+            <div class="num">24/7</div>
+            <div class="lbl">Active</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== HALL OF FAME =============== -->
+  <section class="h2-section h2-hall">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle">Legends</p>
+        <h2>Cybersecurity <span class="text-gradient">Hall of Fame</span></h2>
+      </div>
+      <div class="hall-flex">
+        <div class="glass-card hall-glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="hall-avatar"><img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Clifford Stoll"></div>
+          <h4>Clifford Stoll</h4>
+          <p>Tracked the first nation-state hacker in "The Cuckoo's Egg".</p>
+        </div>
+        <div class="glass-card hall-glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="hall-avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Joanna Rutkowska">
+          </div>
+          <h4>Joanna Rutkowska</h4>
+          <p>Creator of Qubes OS, pioneer in OS security.</p>
+        </div>
+        <div class="glass-card hall-glass" data-aos="fade-up" data-aos-delay="300">
+          <div class="hall-avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Bruce Schneier"></div>
+          <h4>Bruce Schneier</h4>
+          <p>Renowned cryptographer and security author.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== FOOTER =============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 50 50" fill="none">
+                <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#fgA2)" stroke-width="2" fill="none" />
+                <circle cx="25" cy="24" r="4" fill="url(#fgA2)" />
+                <defs>
+                  <linearGradient id="fgA2" x1="5" y1="2" x2="45" y2="48">
+                    <stop offset="0%" stop-color="#00f0ff" />
+                    <stop offset="100%" stop-color="#7b2ff7" />
+                  </linearGradient>
+                </defs>
+              </svg></div>
+            <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+          </a>
+          <p>Defending the digital frontier with next-generation cybersecurity solutions powered by AI.</p>
+          <div class="footer-socials"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i
+                class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-github"></i></a><a href="#"><i
+                class="fab fa-youtube"></i></a></div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Threat Intelligence</a></li>
+            <li><a href="services.html">Penetration Testing</a></li>
+            <li><a href="services.html">Cloud Security</a></li>
+            <li><a href="services.html">Incident Response</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 100 Cyber Lane, Silicon Valley, CA</li>
+            <li><i class="fas fa-envelope"></i> security@cyberx.io</li>
+            <li><i class="fas fa-phone"></i> +1 (888) CYBER-XS</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CyberX. All rights reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a
+            href="#">Cookie Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>AOS.init({ duration: 900, once: true, offset: 80, easing: 'ease-out-cubic' });</script>
+  <script src="js/main.js"></script>
+
+  <!-- HOME 2 SPECIFIC SCRIPTS -->
+  <script>
+    (function () {
+      // ---- Hero Particle Canvas ----
+      const canvas = document.getElementById('heroParticles');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        let w, h, particles = [];
+        function resize() {
+          const hero = canvas.parentElement;
+          w = canvas.width = hero.offsetWidth;
+          h = canvas.height = hero.offsetHeight;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        class Particle {
+          constructor() { this.reset(); }
+          reset() {
+            this.x = Math.random() * w;
+            this.y = Math.random() * h;
+            this.vx = (Math.random() - 0.5) * 0.4;
+            this.vy = (Math.random() - 0.5) * 0.4;
+            this.r = Math.random() * 2 + 0.5;
+            this.alpha = Math.random() * 0.4 + 0.1;
+            this.color = Math.random() > 0.5 ? '0,240,255' : '123,47,247';
+          }
+          update() {
+            this.x += this.vx;
+            this.y += this.vy;
+            if (this.x < 0 || this.x > w || this.y < 0 || this.y > h) this.reset();
+          }
+          draw() {
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${this.color},${this.alpha})`;
+            ctx.fill();
+          }
+        }
+
+        for (let i = 0; i < 60; i++) particles.push(new Particle());
+
+        function connectParticles() {
+          for (let i = 0; i < particles.length; i++) {
+            for (let j = i + 1; j < particles.length; j++) {
+              const dx = particles[i].x - particles[j].x;
+              const dy = particles[i].y - particles[j].y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < 150) {
+                ctx.beginPath();
+                ctx.moveTo(particles[i].x, particles[i].y);
+                ctx.lineTo(particles[j].x, particles[j].y);
+                ctx.strokeStyle = `rgba(0,240,255,${0.06 * (1 - dist / 150)})`;
+                ctx.lineWidth = 0.5;
+                ctx.stroke();
+              }
+            }
+          }
+        }
+
+        function animate() {
+          ctx.clearRect(0, 0, w, h);
+          particles.forEach(p => { p.update(); p.draw(); });
+          connectParticles();
+          requestAnimationFrame(animate);
+        }
+        animate();
+      }
+
+      // ---- Skill Bar Animation ----
+      const skillBars = document.querySelectorAll('.skill-bar-fill');
+      if (skillBars.length) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const bar = entry.target;
+              const width = bar.getAttribute('data-width');
+              if (width) bar.style.width = width;
+              obs.unobserve(bar);
+            }
+          });
+        }, { threshold: 0.3 });
+        skillBars.forEach(bar => obs.observe(bar));
+      }
+
+      // ---- Terminal typing animation ----
+      const termLines = document.querySelectorAll('.term-line');
+      if (termLines.length) {
+        const termObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.style.animationPlayState = 'running';
+              termObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.5 });
+        termLines.forEach(line => {
+          line.style.animationPlayState = 'paused';
+          termObs.observe(line);
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>

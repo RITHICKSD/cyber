@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — CyberX | Premium Cybersecurity Solutions</title>
+  <meta name="description"
+    content="CyberX offers world-class cybersecurity services: Threat Intelligence, Penetration Testing, Cloud Security, Identity Management, Network Security, and Incident Response.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 50 50' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2L45 14V36L25 48L5 36V14L25 2Z' stroke='%2300f0ff' stroke-width='2' fill='none' /%3E%3Ccircle cx='25' cy='24' r='4' fill='%2300f0ff' /%3E%3C/svg%3E">
+</head>
+
+<body>
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-spinner"></div>
+      <div class="preloader-text">CYBERX</div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 50 50" fill="none">
+            <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#lgS)" stroke-width="2" fill="none" />
+            <path d="M25 8L39 16V34L25 42L11 34V16L25 8Z" stroke="url(#lgS)" stroke-width="1.5" fill="none"
+              opacity="0.5" />
+            <circle cx="25" cy="24" r="4" fill="url(#lgS)" />
+            <defs>
+              <linearGradient id="lgS" x1="5" y1="2" x2="45" y2="48">
+                <stop offset="0%" stop-color="#00f0ff" />
+                <stop offset="100%" stop-color="#7b2ff7" />
+              </linearGradient>
+            </defs>
+          </svg></div>
+        <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+      </a>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+            <div class="dropdown-menu"><a href="index.html"><i class="fas fa-home"></i> Home 1</a><a
+                href="home2.html"><i class="fas fa-layer-group"></i> Home 2</a></div>
+          </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Dashboard <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+            <div class="dropdown-menu"><a href="dashboard.html"><i class="fas fa-user-shield"></i> User Dashboard</a><a
+                href="admin.html"><i class="fas fa-cogs"></i> Admin Dashboard</a></div>
+          </li>
+          <li class="mobile-only"><a href="login.html" class="nav-login-btn"><i class="fas fa-lock"></i> Login</a></li>
+        </ul>
+      </nav>
+       <div class="header-actions">
+        <button class="theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <button class="globe-btn dir-toggle" title="Toggle LTR/RTL"><i class="fas fa-globe"></i></button>
+        <a href="login.html" class="login-btn" style="text-decoration:none;"><i class="fas fa-lock"></i> Login</a>
+      </div>
+      <button class="mobile-toggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="position:relative;">
+    <div class="hero-bg"
+      style="background:url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;position:absolute;inset:0;z-index:0;">
+    </div>
+    <div class="hero-overlay" style="position:absolute;inset:0;z-index:1;"></div>
+    <div class="container" style="position:relative;z-index:4;">
+      <p class="section-subtitle" style="color:#00ff88;">What We Offer</p>
+      <h1>Our <span class="text-gradient">Services</span></h1>
+    </div>
+  </section>
+
+  <!-- SERVICE 1: THREAT INTELLIGENCE -->
+  <section class="service-detail-section">
+    <div class="container">
+      <div class="service-detail-block" data-aos="fade-up">
+        <div class="service-detail-content">
+          <div class="service-icon-wrapper"><i class="fas fa-satellite-dish"></i></div>
+          <h2>Threat <span class="text-gradient">Intelligence</span></h2>
+          <p>Our AI-powered threat intelligence platform monitors the global threat landscape in real-time, aggregating
+            data from over 500+ intelligence feeds, dark web sources, and proprietary sensors deployed across 40+
+            countries.</p>
+          <p>We contextualize data for your specific industry, technology stack, and risk profile, delivering actionable
+            intelligence for proactive defense.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Real-time dark web monitoring &amp; credential leak detection</li>
+            <li><i class="fas fa-check-circle"></i> Industry-specific threat briefings &amp; custom IOC feeds</li>
+            <li><i class="fas fa-check-circle"></i> AI-driven threat scoring with 99.97% accuracy</li>
+            <li><i class="fas fa-check-circle"></i> Automated STIX/TAXII integration with your SIEM</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80"
+              alt="Threat Intelligence Dashboard" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 2: PENETRATION TESTING -->
+  <section class="service-detail-section">
+    <div class="container">
+      <div class="service-detail-block reverse" data-aos="fade-up">
+        <div class="service-detail-content">
+          <div class="service-icon-wrapper" style="background:rgba(123,47,247,0.08);"><i class="fas fa-user-secret"
+              style="color:var(--secondary);"></i></div>
+          <h2>Penetration <span class="text-gradient">Testing</span></h2>
+          <p>Our elite red team simulates real-world attack scenarios using TTPs employed by nation-state actors and
+            advanced persistent threats. We deliver manual, intelligence-led penetration tests.</p>
+          <p>Every engagement is mapped to the MITRE ATT&CK framework, ensuring comprehensive coverage and clear
+            remediation guidance.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Web application, API, and mobile penetration testing</li>
+            <li><i class="fas fa-check-circle"></i> Red team operations &amp; adversary simulation</li>
+            <li><i class="fas fa-check-circle"></i> Social engineering &amp; phishing campaigns</li>
+            <li><i class="fas fa-check-circle"></i> MITRE ATT&CK mapped reporting with proof-of-concept</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-img-wrap">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=80"
+              alt="Penetration Testing" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 3: CLOUD SECURITY -->
+  <section class="service-detail-section">
+    <div class="container">
+      <div class="service-detail-block" data-aos="fade-up">
+        <div class="service-detail-content">
+          <div class="service-icon-wrapper" style="background:rgba(0,255,136,0.08);"><i class="fas fa-cloud-bolt"
+              style="color:var(--accent);"></i></div>
+          <h2>Cloud <span class="text-gradient">Security</span></h2>
+          <p>Secure your cloud infrastructure across AWS, Azure, and GCP with our Cloud Security Posture Management
+            (CSPM) and Cloud Workload Protection Platform (CWPP).</p>
+          <p>From container security to serverless protection, our platform provides unified visibility across your
+            entire multi-cloud environment.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Multi-cloud CSPM (AWS, Azure, GCP) &amp; CWPP</li>
+            <li><i class="fas fa-check-circle"></i> Container &amp; Kubernetes security (runtime + image scanning)</li>
+            <li><i class="fas fa-check-circle"></i> Infrastructure-as-Code scanning (Terraform, CloudFormation)</li>
+            <li><i class="fas fa-check-circle"></i> Cloud compliance automation (CIS, NIST, PCI)</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=80"
+              alt="Cloud Security" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 4: IDENTITY & ACCESS -->
+  <section class="service-detail-section">
+    <div class="container">
+      <div class="service-detail-block reverse" data-aos="fade-up">
+        <div class="service-detail-content">
+          <div class="service-icon-wrapper" style="background:rgba(255,56,96,0.08);"><i class="fas fa-fingerprint"
+              style="color:var(--accent-red);"></i></div>
+          <h2>Identity & Access <span class="text-gradient">Management</span></h2>
+          <p>Implement Zero Trust architecture with our comprehensive IAM solutions. From privileged access management
+            to multi-factor authentication and SSO, we secure every identity.</p>
+          <p>Our behavioral analytics engine detects compromised credentials and insider threats by analyzing 200+
+            behavioral signals in real-time.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Zero Trust architecture design &amp; implementation</li>
+            <li><i class="fas fa-check-circle"></i> Privileged Access Management with just-in-time access</li>
+            <li><i class="fas fa-check-circle"></i> Adaptive MFA &amp; passwordless authentication</li>
+            <li><i class="fas fa-check-circle"></i> User behavior analytics (UEBA) for insider threat detection</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=700&q=80"
+              alt="Identity Management" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 5: NETWORK SECURITY -->
+  <section class="service-detail-section">
+    <div class="container">
+      <div class="service-detail-block" data-aos="fade-up">
+        <div class="service-detail-content">
+          <div class="service-icon-wrapper"><i class="fas fa-network-wired"></i></div>
+          <h2>Network <span class="text-gradient">Security</span></h2>
+          <p>Our Next-Gen Firewall and Network Detection & Response solutions provide deep packet inspection, encrypted
+            traffic analysis, and micro-segmentation across your entire network.</p>
+          <p>With AI-powered anomaly detection, we identify lateral movement, data exfiltration, and C2 traffic that
+            traditional security misses.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Next-Gen Firewall &amp; micro-segmentation</li>
+            <li><i class="fas fa-check-circle"></i> Network Detection &amp; Response (NDR) with ML</li>
+            <li><i class="fas fa-check-circle"></i> Encrypted traffic analysis (TLS 1.3 visibility)</li>
+            <li><i class="fas fa-check-circle"></i> SD-WAN security &amp; SASE implementation</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=700&q=80"
+              alt="Network Security" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 6: INCIDENT RESPONSE -->
+  <section class="service-detail-section">
+    <div class="container">
+      <div class="service-detail-block reverse" data-aos="fade-up">
+        <div class="service-detail-content">
+          <div class="service-icon-wrapper" style="background:rgba(255,221,87,0.08);"><i class="fas fa-bell"
+              style="color:#ffdd57;"></i></div>
+          <h2>Incident <span class="text-gradient">Response</span></h2>
+          <p>When a breach occurs, every second counts. Our 24/7 IR team deploys within 15 minutes, leveraging digital
+            forensics and threat hunting to contain, eradicate, and recover.</p>
+          <p>Post-incident, we deliver comprehensive forensic reports, root cause analysis, and actionable
+            recommendations to prevent recurrence.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> 24/7/365 emergency response with 15-minute SLA</li>
+            <li><i class="fas fa-check-circle"></i> Digital forensics &amp; malware reverse engineering</li>
+            <li><i class="fas fa-check-circle"></i> Ransomware negotiation &amp; recovery</li>
+            <li><i class="fas fa-check-circle"></i> Post-incident review &amp; compliance reporting</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-img-wrap">
+            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=700&q=80"
+              alt="Incident Response" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="approach-section">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <p class="section-subtitle">Our Methodology</p>
+        <h2>How We <span class="text-gradient">Approach</span> Security</h2>
+      </div>
+      <div class="approach-grid">
+        <div class="approach-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="approach-step">01</div>
+          <h4>Assess</h4>
+          <p>Comprehensive security assessment to identify vulnerabilities, risks, and compliance gaps across your
+            infrastructure.</p>
+        </div>
+        <div class="approach-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="approach-step">02</div>
+          <h4>Design</h4>
+          <p>Custom security architecture tailored to your threat landscape, industry requirements, and business
+            objectives.</p>
+        </div>
+        <div class="approach-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="approach-step">03</div>
+          <h4>Implement</h4>
+          <p>Deploy security controls, configure monitoring, and integrate with existing systems — zero disruption
+            guaranteed.</p>
+        </div>
+        <div class="approach-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="approach-step">04</div>
+          <h4>Monitor</h4>
+          <p>24/7 SOC monitoring with AI-powered threat detection, automated response playbooks, and escalation
+            procedures.</p>
+        </div>
+        <div class="approach-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="approach-step">05</div>
+          <h4>Optimize</h4>
+          <p>Continuous security testing, red team exercises, and threat model updates to stay ahead of evolving
+            threats.</p>
+        </div>
+        <div class="approach-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="approach-step">06</div>
+          <h4>Report</h4>
+          <p>Executive dashboards, compliance reports, and threat intelligence briefings for your security leadership.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="page-cta-section">
+    <div class="container" data-aos="zoom-in">
+      <h2>Ready to Secure Your <span class="text-gradient">Business</span>?</h2>
+      <p>Let our experts assess your security posture and create a custom protection plan.</p>
+      <a href="contact.html" class="btn btn-primary btn-glow"><i class="fas fa-shield-halved"></i> Get a Free
+        Assessment</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 50 50" fill="none">
+                <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#fgS)" stroke-width="2" fill="none" />
+                <circle cx="25" cy="24" r="4" fill="url(#fgS)" />
+                <defs>
+                  <linearGradient id="fgS" x1="5" y1="2" x2="45" y2="48">
+                    <stop offset="0%" stop-color="#00f0ff" />
+                    <stop offset="100%" stop-color="#7b2ff7" />
+                  </linearGradient>
+                </defs>
+              </svg></div>
+            <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+          </a>
+          <p>Defending the digital frontier with next-generation cybersecurity solutions powered by AI.</p>
+          <div class="footer-socials"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i
+                class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-github"></i></a><a href="#"><i
+                class="fab fa-youtube"></i></a></div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Threat Intelligence</a></li>
+            <li><a href="services.html">Penetration Testing</a></li>
+            <li><a href="services.html">Cloud Security</a></li>
+            <li><a href="services.html">Incident Response</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 100 Cyber Lane, Silicon Valley, CA</li>
+            <li><i class="fas fa-envelope"></i> security@cyberx.io</li>
+            <li><i class="fas fa-phone"></i> +1 (888) CYBER-XS</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CyberX. All rights reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a
+            href="#">Cookie Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>AOS.init({ duration: 900, once: true, offset: 80, easing: 'ease-out-cubic' });</script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

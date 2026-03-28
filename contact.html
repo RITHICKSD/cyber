@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — CyberX | Get In Touch</title>
+  <meta name="description"
+    content="Contact CyberX — Get in touch with our cybersecurity experts. 24/7 support, global offices, and emergency incident response.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 50 50' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2L45 14V36L25 48L5 36V14L25 2Z' stroke='%2300f0ff' stroke-width='2' fill='none' /%3E%3Ccircle cx='25' cy='24' r='4' fill='%2300f0ff' /%3E%3C/svg%3E">
+</head>
+
+<body>
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-spinner"></div>
+      <div class="preloader-text">CYBERX</div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><svg viewBox="0 0 50 50" fill="none">
+            <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#lgC)" stroke-width="2" fill="none" />
+            <path d="M25 8L39 16V34L25 42L11 34V16L25 8Z" stroke="url(#lgC)" stroke-width="1.5" fill="none"
+              opacity="0.5" />
+            <circle cx="25" cy="24" r="4" fill="url(#lgC)" />
+            <defs>
+              <linearGradient id="lgC" x1="5" y1="2" x2="45" y2="48">
+                <stop offset="0%" stop-color="#00f0ff" />
+                <stop offset="100%" stop-color="#7b2ff7" />
+              </linearGradient>
+            </defs>
+          </svg></div>
+        <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+      </a>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+            <div class="dropdown-menu"><a href="index.html"><i class="fas fa-home"></i> Home 1</a><a
+                href="home2.html"><i class="fas fa-layer-group"></i> Home 2</a></div>
+          </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+          <li><a href="#">Dashboard <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+            <div class="dropdown-menu"><a href="dashboard.html"><i class="fas fa-user-shield"></i> User Dashboard</a><a
+                href="admin.html"><i class="fas fa-cogs"></i> Admin Dashboard</a></div>
+          </li>
+          <li class="mobile-only"><a href="login.html" class="nav-login-btn"><i class="fas fa-lock"></i> Login</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <button class="globe-btn dir-toggle" title="Toggle LTR/RTL"><i class="fas fa-globe"></i></button>
+        <a href="login.html" class="login-btn" style="text-decoration:none;"><i class="fas fa-lock"></i> Login</a>
+      </div>
+      <button class="mobile-toggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="position:relative;">
+    <div class="hero-bg"
+      style="background:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;position:absolute;inset:0;z-index:0;">
+    </div>
+    <div class="hero-overlay" style="position:absolute;inset:0;z-index:1;"></div>
+    <div class="container" style="position:relative;z-index:4;">
+      <p class="section-subtitle" style="color:#ffdd57;">Get In Touch</p>
+      <h1>Contact <span class="text-gradient">CyberX</span></h1>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="contact-info-section">
+    <div class="container">
+      <div class="contact-info-grid">
+        <div class="contact-info-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h4>Visit Us</h4>
+          <p>100 Cyber Lane<br>Silicon Valley, CA 94025<br>United States</p>
+        </div>
+        <div class="contact-info-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon" style="background:linear-gradient(135deg,rgba(123,47,247,0.08),rgba(0,240,255,0.05));"><i
+              class="fas fa-phone-alt" style="color:var(--secondary);"></i></div>
+          <h4>Call Us</h4>
+          <p>Sales: +1 (888) CYBER-XS<br>Support: +1 (888) 292-3797<br>Emergency: +1 (800) 911-HACK</p>
+        </div>
+        <div class="contact-info-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon" style="background:linear-gradient(135deg,rgba(0,255,136,0.08),rgba(0,240,255,0.05));"><i
+              class="fas fa-envelope" style="color:var(--accent);"></i></div>
+          <h4>Email Us</h4>
+          <p>General: info@cyberx.io<br>Sales: sales@cyberx.io<br>Security: security@cyberx.io</p>
+        </div>
+        <div class="contact-info-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="icon" style="background:linear-gradient(135deg,rgba(255,221,87,0.08),rgba(0,240,255,0.05));"><i
+              class="fas fa-clock" style="color:#ffdd57;"></i></div>
+          <h4>Working Hours</h4>
+          <p>Mon – Fri: 8AM – 8PM PST<br>Sat: 9AM – 5PM PST<br>SOC: 24/7/365</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form-section">
+    <div class="container">
+      <div class="contact-form-grid">
+        <div class="contact-form-content" data-aos="fade-right">
+          <p class="section-subtitle">Send a Message</p>
+          <h2>Let's Discuss Your <span class="text-gradient">Security Needs</span></h2>
+          <p>Fill out the form and our team will get back to you within 2 business hours. For emergencies, call our 24/7
+            hotline.</p>
+          <div class="contact-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-bolt"></i>
+              <div>
+                <h5>Fast Response</h5>
+                <p>Under 2 hours for all inquiries</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-user-tie"></i>
+              <div>
+                <h5>Dedicated Expert</h5>
+                <p>Speak directly with a senior analyst</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-file-shield"></i>
+              <div>
+                <h5>Free Assessment</h5>
+                <p>Complimentary security audit included</p>
+              </div>
+            </div>
+          </div>
+          <!-- Team image -->
+          <div class="service-img-wrap" style="margin-top:32px;border-radius:16px;" data-aos="fade-up"
+            data-aos-delay="200">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80"
+              alt="Our Team" style="height:220px;" loading="lazy">
+            <div class="service-img-overlay"></div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper" data-aos="fade-left">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="company">Company Name</label>
+              <input type="text" id="company" name="company" placeholder="Your Company Inc.">
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Select a service</option>
+                <option value="threat-intelligence">Threat Intelligence</option>
+                <option value="penetration-testing">Penetration Testing</option>
+                <option value="cloud-security">Cloud Security</option>
+                <option value="iam">Identity & Access Management</option>
+                <option value="network-security">Network Security</option>
+                <option value="incident-response">Incident Response</option>
+                <option value="other">Other / Custom Solution</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your security challenges..."
+                required></textarea>
+            </div>
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="privacy" name="privacy" required>
+              <label for="privacy">I agree to the <a href="#">Privacy Policy</a> and consent to CyberX processing my
+                data.</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-glow submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL OFFICES MAP -->
+  <section class="offices-section">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <p class="section-subtitle">Worldwide Presence</p>
+        <h2>Our Global <span class="text-gradient">Offices</span></h2>
+      </div>
+      <div class="offices-map" data-aos="fade-up" data-aos-delay="200">
+        <svg viewBox="0 0 900 450" xmlns="http://www.w3.org/2000/svg">
+          <rect width="900" height="450" rx="16" fill="#0d0d2b" stroke="rgba(0,240,255,0.05)" stroke-width="1" />
+          <path
+            d="M150,100 Q180,80 220,90 L240,100 Q250,120 240,140 L220,160 Q200,180 180,170 L160,150 Q140,130 150,100Z"
+            fill="none" stroke="rgba(0,240,255,0.12)" stroke-width="1" />
+          <path
+            d="M220,200 Q240,190 250,210 L255,250 Q250,280 235,300 L225,310 Q210,300 215,270 L210,240 Q215,215 220,200Z"
+            fill="none" stroke="rgba(0,240,255,0.1)" stroke-width="1" />
+          <path d="M400,80 Q420,70 450,80 L470,95 Q480,110 470,130 L450,140 Q430,145 410,135 L395,120 Q390,100 400,80Z"
+            fill="none" stroke="rgba(0,240,255,0.12)" stroke-width="1" />
+          <path
+            d="M420,160 Q440,150 460,160 L470,190 Q475,230 460,270 L445,290 Q430,285 425,260 L415,220 Q410,190 420,160Z"
+            fill="none" stroke="rgba(0,240,255,0.1)" stroke-width="1" />
+          <path
+            d="M520,70 Q570,60 620,70 L680,90 Q720,110 740,140 L750,170 Q740,190 710,180 L660,160 Q620,150 580,140 L540,130 Q510,115 520,70Z"
+            fill="none" stroke="rgba(0,240,255,0.12)" stroke-width="1" />
+          <path
+            d="M700,280 Q730,270 760,280 L775,300 Q780,320 765,335 L740,340 Q720,335 710,315 L700,295 Q695,285 700,280Z"
+            fill="none" stroke="rgba(0,240,255,0.1)" stroke-width="1" />
+          <circle cx="170" cy="130" r="5" fill="#00f0ff">
+            <animate attributeName="r" values="3;7;3" dur="2s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="170" cy="130" r="12" fill="none" stroke="#00f0ff" opacity="0.3">
+            <animate attributeName="r" values="8;18;8" dur="2s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.3;0;0.3" dur="2s" repeatCount="indefinite" />
+          </circle>
+          <text x="130" y="155" font-size="8" fill="#00f0ff" font-family="Rajdhani,sans-serif">San Francisco</text>
+          <circle cx="230" cy="115" r="4" fill="#7b2ff7">
+            <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite" />
+          </circle>
+          <text x="235" y="112" font-size="8" fill="#7b2ff7" font-family="Rajdhani,sans-serif">New York</text>
+          <circle cx="420" cy="100" r="5" fill="#00f0ff">
+            <animate attributeName="r" values="3;7;3" dur="2.2s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="420" cy="100" r="12" fill="none" stroke="#00f0ff" opacity="0.3">
+            <animate attributeName="r" values="8;18;8" dur="2.2s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.3;0;0.3" dur="2.2s" repeatCount="indefinite" />
+          </circle>
+          <text x="425" y="95" font-size="8" fill="#00f0ff" font-family="Rajdhani,sans-serif">London</text>
+          <circle cx="530" cy="160" r="4" fill="#00ff88">
+            <animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite" />
+          </circle>
+          <text x="535" y="157" font-size="8" fill="#00ff88" font-family="Rajdhani,sans-serif">Dubai</text>
+          <circle cx="680" cy="195" r="4" fill="#7b2ff7">
+            <animate attributeName="r" values="3;6;3" dur="2.3s" repeatCount="indefinite" />
+          </circle>
+          <text x="685" y="192" font-size="8" fill="#7b2ff7" font-family="Rajdhani,sans-serif">Singapore</text>
+          <circle cx="740" cy="120" r="5" fill="#00f0ff">
+            <animate attributeName="r" values="3;7;3" dur="2.1s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="740" cy="120" r="12" fill="none" stroke="#00f0ff" opacity="0.3">
+            <animate attributeName="r" values="8;18;8" dur="2.1s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.3;0;0.3" dur="2.1s" repeatCount="indefinite" />
+          </circle>
+          <text x="745" y="117" font-size="8" fill="#00f0ff" font-family="Rajdhani,sans-serif">Tokyo</text>
+          <circle cx="745" cy="310" r="4" fill="#00ff88">
+            <animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite" />
+          </circle>
+          <text x="750" y="307" font-size="8" fill="#00ff88" font-family="Rajdhani,sans-serif">Sydney</text>
+          <line x1="170" y1="130" x2="420" y2="100" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"
+            stroke-dasharray="4 4" />
+          <line x1="420" y1="100" x2="530" y2="160" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"
+            stroke-dasharray="4 4" />
+          <line x1="530" y1="160" x2="740" y2="120" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"
+            stroke-dasharray="4 4" />
+          <line x1="680" y1="195" x2="745" y2="310" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"
+            stroke-dasharray="4 4" />
+          <text x="20" y="30" font-size="9" fill="#00f0ff" font-family="Orbitron,sans-serif" letter-spacing="2">GLOBAL
+            OPERATIONS</text>
+          <text x="20" y="435" font-size="8" fill="#8888a0" font-family="Rajdhani,sans-serif">7 offices | 40+ countries
+            served | 24/7 global SOC coverage</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY BANNER -->
+  <section class="emergency-section">
+    <div class="container">
+      <div class="emergency-banner" data-aos="fade-up">
+        <div class="emergency-icon"><i class="fas fa-exclamation-triangle blink"></i></div>
+        <div class="emergency-content">
+          <h3>Under Active Attack?</h3>
+          <p>Our Incident Response team is standing by 24/7. Don't wait — every second counts during a breach.</p>
+        </div>
+        <a href="tel:+18009114225" class="btn btn-primary btn-glow emergency-btn"><i class="fas fa-phone-alt"></i> Call
+          Now: +1 (800) 911-HACK</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="page-cta-section">
+    <div class="container" data-aos="zoom-in">
+      <h2>Prefer a <span class="text-gradient">Live Demo</span>?</h2>
+      <p>Schedule a personalized walkthrough of our platform with one of our senior security consultants.</p>
+      <a href="#contactForm" class="btn btn-primary btn-glow"><i class="fas fa-calendar-alt"></i> Book a Demo</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 50 50" fill="none">
+                <path d="M25 2L45 14V36L25 48L5 36V14L25 2Z" stroke="url(#fgC)" stroke-width="2" fill="none" />
+                <circle cx="25" cy="24" r="4" fill="url(#fgC)" />
+                <defs>
+                  <linearGradient id="fgC" x1="5" y1="2" x2="45" y2="48">
+                    <stop offset="0%" stop-color="#00f0ff" />
+                    <stop offset="100%" stop-color="#7b2ff7" />
+                  </linearGradient>
+                </defs>
+              </svg></div>
+            <div class="logo-text"><span class="cyber">CYBER</span><span class="x">X</span></div>
+          </a>
+          <p>Defending the digital frontier with next-generation cybersecurity solutions powered by AI.</p>
+          <div class="footer-socials"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i
+                class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-github"></i></a><a href="#"><i
+                class="fab fa-youtube"></i></a></div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Threat Intelligence</a></li>
+            <li><a href="services.html">Penetration Testing</a></li>
+            <li><a href="services.html">Cloud Security</a></li>
+            <li><a href="services.html">Incident Response</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 100 Cyber Lane, Silicon Valley, CA</li>
+            <li><i class="fas fa-envelope"></i> security@cyberx.io</li>
+            <li><i class="fas fa-phone"></i> +1 (888) CYBER-XS</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CyberX. All rights reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a
+            href="#">Cookie Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>AOS.init({ duration: 900, once: true, offset: 80, easing: 'ease-out-cubic' });</script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
