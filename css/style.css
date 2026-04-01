@@ -128,6 +128,12 @@ h4 {
   background-clip: text;
 }
 
+html.light-theme .text-gradient {
+  background: linear-gradient(135deg, #0088dd, #5500aa);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
 .section-subtitle {
   font-family: var(--font-mono);
   font-size: 0.85rem;
@@ -381,6 +387,7 @@ body.light-theme .theme-toggle .fa-sun,
 html.light-theme .theme-toggle .fa-sun {
   display: block;
 }
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -946,7 +953,8 @@ html.light-theme .theme-toggle .fa-sun {
   }
 
   .nav.active .dropdown-menu {
-    display: none; /* Hide by default on mobile sidebar */
+    display: none;
+    /* Hide by default on mobile sidebar */
     position: static;
     opacity: 1;
     visibility: visible;
@@ -984,7 +992,8 @@ html.light-theme .theme-toggle .fa-sun {
 
   .mobile-toggle {
     display: flex;
-    z-index: 1001; /* Ensure it stays above nav */
+    z-index: 1001;
+    /* Ensure it stays above nav */
   }
 
   .header-actions .login-btn {

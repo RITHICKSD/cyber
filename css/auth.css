@@ -18,6 +18,7 @@
     --text: #e0e0e0;
     --text-muted: #a0a0c0;
     --text-heading: #ffffff;
+    --font-heading: 'Orbitron', sans-serif;
 }
 
 html.light-theme {
@@ -149,28 +150,30 @@ html.light-theme .auth-dir-toggle.theme-toggle .fa-moon {
 
 .auth-logo {
     display: inline-flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     text-decoration: none;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
+    transition: var(--transition);
 }
 
 .auth-logo .logo-icon {
-    width: 42px;
-    height: 42px;
+    width: 45px;
+    height: 45px;
 }
 
 .auth-logo .logo-text {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.4rem;
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
     font-weight: 800;
-    color: #fff;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
 }
 
 .auth-logo .logo-text .cyber {
-    color: #fff;
+    color: var(--text-heading);
 }
 
 .auth-logo .logo-text .x {

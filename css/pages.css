@@ -18,11 +18,12 @@
 
 /* Light Theme Pages Overrides */
 html.light-theme .page-hero { background: #f8faff; }
-html.light-theme .page-hero .hero-bg { filter: brightness(1.2) saturate(1) opacity(0.7); }
-html.light-theme .page-hero .hero-overlay { background: linear-gradient(135deg, rgba(248, 250, 255, 0.7) 0%, rgba(240, 244, 255, 0.5) 100%) !important; }
-html.light-theme .page-hero h1 { color: var(--text-heading) !important; text-shadow: none !important; }
+html.light-theme .page-hero .hero-bg { filter: brightness(1.1) saturate(1.1) opacity(0.85); }
+html.light-theme .page-hero .hero-overlay { background: linear-gradient(135deg, rgba(248, 250, 255, 0.5) 0%, rgba(240, 244, 255, 0.3) 100%) !important; }
+html.light-theme .page-hero h1 { color: #000 !important; text-shadow: none !important; }
 html.light-theme .page-hero .breadcrumb { color: var(--text-muted) !important; text-shadow: none !important; }
-html.light-theme .page-hero .breadcrumb a { color: var(--primary-dark, #008899) !important; text-shadow: none !important; }
+html.light-theme .page-hero .breadcrumb a { color: var(--primary-dark, #007080) !important; text-shadow: none !important; }
+html.light-theme .page-hero::after { opacity: 0.2; }
 
 html.light-theme .story-section, 
 html.light-theme .mission-section, 
@@ -136,7 +137,7 @@ html.light-theme .offices-map svg text {
   background-size: 80px 80px;
   animation: meshDrift 20s linear infinite;
   pointer-events: none;
-  z-index: 3;
+  z-index: 1;
 }
 
 @keyframes meshDrift {

@@ -19,7 +19,8 @@
       document.documentElement.classList.add('light-theme');
     }
   </script>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 50 50' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2L45 14V36L25 48L5 36V14L25 2Z' stroke='%2300f0ff' stroke-width='2' fill='none' /%3E%3Ccircle cx='25' cy='24' r='4' fill='%2300f0ff' /%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg viewBox='0 0 50 50' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2L45 14V36L25 48L5 36V14L25 2Z' stroke='%2300f0ff' stroke-width='2' fill='none' /%3E%3Ccircle cx='25' cy='24' r='4' fill='%2300f0ff' /%3E%3C/svg%3E">
 </head>
 
 <body>
@@ -85,12 +86,9 @@
 
   <!-- PAGE HERO -->
   <section class="page-hero" style="position:relative;">
-    <div class="hero-bg"
-      style="background: url('https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat; position:absolute; inset:0; z-index:0;">
-    </div>
     <div class="hero-overlay" style="background:rgba(13,13,43,0.45); position:absolute; inset:0; z-index:1;"></div>
     <div class="container" style="position:relative; z-index:2;">
-      <p class="section-subtitle">Who We Are</p>
+      <p class="section-subtitle"></p>
       <h1>About <span class="text-gradient">CyberX</span></h1>
     </div>
   </section>
@@ -114,19 +112,21 @@
                 </radialGradient>
               </defs>
               <rect width="420" height="350" fill="url(#radarGrid)" />
-              
+
               <!-- Radar Circles -->
               <circle cx="210" cy="175" r="140" fill="none" stroke="rgba(0,240,255,0.1)" stroke-width="1" />
               <circle cx="210" cy="175" r="100" fill="none" stroke="rgba(0,240,255,0.07)" stroke-width="1" />
               <circle cx="210" cy="175" r="60" fill="none" stroke="rgba(0,240,255,0.04)" stroke-width="1" />
-              
+
               <!-- Rotating Scanner -->
               <g>
                 <path d="M210,175 L210,35 A140,140 0 0,1 331,105 Z" fill="url(#scanGlow)">
-                  <animateTransform attributeName="transform" type="rotate" from="0 210 175" to="360 210 175" dur="5s" repeatCount="indefinite" />
+                  <animateTransform attributeName="transform" type="rotate" from="0 210 175" to="360 210 175" dur="5s"
+                    repeatCount="indefinite" />
                 </path>
                 <line x1="210" y1="175" x2="210" y2="35" stroke="var(--primary)" stroke-width="2">
-                  <animateTransform attributeName="transform" type="rotate" from="0 210 175" to="360 210 175" dur="5s" repeatCount="indefinite" />
+                  <animateTransform attributeName="transform" type="rotate" from="0 210 175" to="360 210 175" dur="5s"
+                    repeatCount="indefinite" />
                 </line>
               </g>
 
@@ -141,8 +141,10 @@
                 <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" />
               </circle>
 
-              <text x="25" y="35" font-size="12" fill="var(--primary)" font-family="Orbitron,sans-serif" font-weight="600" letter-spacing="2">NETWORK SCANNING...</text>
-              <text x="25" y="55" font-size="9" fill="rgba(255,255,255,0.3)" font-family="Rajdhani,sans-serif" letter-spacing="1">ENCRYPTION: AES-256 | STATUS: PROTECTED</text>
+              <text x="25" y="35" font-size="12" fill="var(--primary)" font-family="Orbitron,sans-serif"
+                font-weight="600" letter-spacing="2">NETWORK SCANNING...</text>
+              <text x="25" y="55" font-size="9" fill="rgba(255,255,255,0.3)" font-family="Rajdhani,sans-serif"
+                letter-spacing="1">ENCRYPTION: AES-256 | STATUS: PROTECTED</text>
             </svg>
           </div>
           <svg class="secondary-image" viewBox="0 0 280 250" xmlns="http://www.w3.org/2000/svg">

@@ -14,21 +14,51 @@
 }
 
 /* Home 2 Light Theme Overrides */
-html.light-theme .home2-hero { background: #f8faff; }
-html.light-theme .home2-hero .hero-bg-video { filter: brightness(1) saturate(1) opacity(0.3); }
-html.light-theme .home2-hero .hero-gradient-overlay { 
-  background: linear-gradient(135deg, rgba(248, 250, 255, 0.95) 0%, rgba(240, 244, 255, 0.8) 50%, rgba(248, 250, 255, 0.9) 100%); 
+html.light-theme .home2-hero {
+  background: #f8faff;
 }
-html.light-theme .hero2-floating-card { background: rgba(255, 255, 255, 0.9); border-color: rgba(0,0,0,0.05); }
-html.light-theme .float-card-title { color: var(--text-heading); }
-html.light-theme .glass-card { background: rgba(255, 255, 255, 0.7); border-color: rgba(0,0,0,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.04); }
-html.light-theme .h2-news { background: #ffffff; border-color: rgba(0,0,0,0.06); }
-html.light-theme .partner-logo { background: #f0f2f5; filter: grayscale(1) opacity(0.8); }
-html.light-theme .partner-logo:hover { filter: grayscale(0) opacity(1); }
+
+html.light-theme .home2-hero .hero-bg-video {
+  filter: brightness(1) saturate(1) opacity(0.3);
+}
+
+html.light-theme .home2-hero .hero-gradient-overlay {
+  background: linear-gradient(135deg, rgba(248, 250, 255, 0.95) 0%, rgba(240, 244, 255, 0.8) 50%, rgba(248, 250, 255, 0.9) 100%);
+}
+
+html.light-theme .hero2-floating-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(0, 0, 0, 0.05);
+}
+
+html.light-theme .float-card-title {
+  color: var(--text-heading);
+}
+
+html.light-theme .glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+html.light-theme .h2-news {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+html.light-theme .partner-logo {
+  background: #f0f2f5;
+  filter: grayscale(1) opacity(0.8);
+}
+
+html.light-theme .partner-logo:hover {
+  filter: grayscale(0) opacity(1);
+}
+
 html.light-theme .h2-partners,
-html.light-theme .h2-labs, 
-html.light-theme .h2-cyber-range, 
-html.light-theme .h2-academy, 
+html.light-theme .h2-labs,
+html.light-theme .h2-cyber-range,
+html.light-theme .h2-academy,
 html.light-theme .h2-threat-intel,
 html.light-theme .h2-quiz,
 html.light-theme .h2-careers,
@@ -37,18 +67,52 @@ html.light-theme .h2-gallery,
 html.light-theme .h2-forum,
 html.light-theme .h2-hall,
 html.light-theme .h2-success,
-html.light-theme .h2-skills { 
-  background: linear-gradient(180deg, #f8faff, #ffffff); 
+html.light-theme .h2-skills {
+  background: linear-gradient(180deg, #f8faff, #ffffff);
 }
-html.light-theme .success-card { background: rgba(255, 255, 255, 0.9); border-color: rgba(0,0,0,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.04); }
-html.light-theme .cyber-range-box { background: rgba(255, 255, 255, 0.6); }
-html.light-theme .range-terminal { background: #ffffff; border-color: rgba(0,0,0,0.08); color: #334155; }
-html.light-theme .range-terminal .term-header { border-bottom-color: rgba(0,0,0,0.05); }
-html.light-theme .skill-bar-header .skill-name { color: var(--text-heading); }
-html.light-theme .skill-bar-track { background: rgba(0,0,0,0.06); }
-html.light-theme .hero2-badge { background: rgba(0, 240, 255, 0.12); border-color: rgba(0, 240, 255, 0.2); color: var(--text-heading); }
-html.light-theme .hero2-desc { color: var(--text); }
-html.light-theme .career-tag { background: rgba(0, 240, 255, 0.12); color: var(--primary-dark, #008899); }
+
+html.light-theme .success-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+html.light-theme .cyber-range-box {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+html.light-theme .range-terminal {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.08);
+  color: #334155;
+}
+
+html.light-theme .range-terminal .term-header {
+  border-bottom-color: rgba(0, 0, 0, 0.05);
+}
+
+html.light-theme .skill-bar-header .skill-name {
+  color: var(--text-heading);
+}
+
+html.light-theme .skill-bar-track {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+html.light-theme .hero2-badge {
+  background: rgba(0, 240, 255, 0.12);
+  border-color: rgba(0, 240, 255, 0.2);
+  color: var(--text-heading);
+}
+
+html.light-theme .hero2-desc {
+  color: var(--text);
+}
+
+html.light-theme .career-tag {
+  background: rgba(0, 240, 255, 0.12);
+  color: var(--primary-dark, #008899);
+}
 
 .home2-hero .hero-bg-video {
   position: absolute;
@@ -905,7 +969,8 @@ html.light-theme .career-tag { background: rgba(0, 240, 255, 0.12); color: var(-
   border-radius: 20px;
   overflow: hidden;
   transition: all 0.4s ease;
-  display: flex; /* Necessary for centering metrics at bottom */
+  display: flex;
+  /* Necessary for centering metrics at bottom */
   flex-direction: column;
 }
 
@@ -931,7 +996,8 @@ html.light-theme .career-tag { background: rgba(0, 240, 255, 0.12); color: var(-
   padding: 28px;
   display: flex;
   flex-direction: column;
-  flex: 1; /* Ensures it fills all available card space */
+  flex: 1;
+  /* Ensures it fills all available card space */
 }
 
 .success-card-body .company-tag {
@@ -964,9 +1030,12 @@ html.light-theme .career-tag { background: rgba(0, 240, 255, 0.12); color: var(-
   gap: 8px;
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  white-space: nowrap; /* Forces one line as requested */
-  margin-top: auto; /* Pushes to bottom for alignment */
-  padding-top: 15px; /* Adds space from text above */
+  white-space: nowrap;
+  /* Forces one line as requested */
+  margin-top: auto;
+  /* Pushes to bottom for alignment */
+  padding-top: 15px;
+  /* Adds space from text above */
 }
 
 .success-metric .metric-val {
